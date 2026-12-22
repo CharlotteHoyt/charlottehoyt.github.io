@@ -424,6 +424,16 @@ button:hover {
   padding-top: 24px;
 }
 
+.card video {
+  width: 75%;
+  height: auto;
+  margin-right: auto;
+  margin-left: auto;
+  display: block;
+  padding-top: 15px;
+  padding-top: 24px;
+}
+
 .cardContent {
   padding: 16px;
   padding: 24px;
